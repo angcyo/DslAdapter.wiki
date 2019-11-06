@@ -1,4 +1,4 @@
-欢迎访问`WIFI`文档!
+欢迎访问`WIKI`文档!
 
 借助强大的`Kotlin`语言特性, `DslAdapter`将带给你不一样的`RecyclerView`编程体验, 
 
