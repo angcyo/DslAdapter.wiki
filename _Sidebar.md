@@ -23,6 +23,8 @@
 
 [QA](https://github.com/angcyo/DslAdapter/wiki/QA)
 
+[谈谈设计思想](https://github.com/angcyo/DslAdapter/wiki/%E8%B0%88%E8%B0%88%E8%AE%BE%E8%AE%A1%E6%80%9D%E6%83%B3)
+
 # 联系作者
 
 [CSDN博客](https://blog.csdn.net/angcyo)
